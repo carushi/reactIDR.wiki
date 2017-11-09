@@ -46,12 +46,12 @@ bash count_and_cov.sh /docker/directory/test.bam (test2.bam test3.bam...)
 * -q <qual>(the minimum quality to be remained)
   * Default: 0
   * Reads whose quality is less than qual are filtered.
-* -k
-  * Keep temporary files for any purpose.
 * -l <lcut>(the minimum length to be remained)
   * Default: 300
   * Reads whose length is less than lcut are filtered.
   * <b>Remove sequencing reads of the maximum length</b> because reads without any truncation cannot detect the probing sites.
+* -k
+  * Keep temporary files for any purpose.
 
 ## <a name="head5"></a>5. Copy the results to your local shell
 
