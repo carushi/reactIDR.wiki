@@ -1,7 +1,5 @@
 # Convert bam files to bed files
-## Requirement
-* [Docker hub](https://hub.docker.com/r/carushi/rt_end_counter/)
-* [Script files](https://github.com/carushi/RT_end_counter)
+<br>
 
 ## Workflow
 1. [Install Docker](#head1)
@@ -10,6 +8,13 @@
 1. [Run scripts](#head4)
 1. [Copy the results to your local shell](#head5)
 
+<br>
+
+## Requirement
+
+* Docker
+
+<br>
 
 ***
 
