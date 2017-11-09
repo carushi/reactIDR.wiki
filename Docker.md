@@ -38,7 +38,7 @@ Or mount your local directory.
 ## <a name="head4"></a>4. Run scripts
 
 ```
-bash count_and_cov.sh /docker/directory/test.bam test2.bam test3.bam...
+bash count_and_cov.sh /docker/directory/test.bam (test2.bam test3.bam...)
 ```
 
 ### Options:
