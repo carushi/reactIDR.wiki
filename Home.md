@@ -21,15 +21,15 @@ cd ../example && bash training.sh    # Run test
 ### What is your input
 * <b>Bam file</b>
     * Use ![docker image](https://hub.docker.com/r/carushi/rt_end_counter/) to convert to the bed file
-    * ![How to](https://github.com/carushi/ParasoR/wiki/Docker)
+    * [Move to tutorial](https://github.com/carushi/ParasoR/wiki/Docker)
 * <b>Bed file</b>
     * Use scripts to convert to the tab file
-    * ![How to](https://github.com/carushi/ParasoR/wiki/Preprocessing)
+    * [Move to tutorial](https://github.com/carushi/ParasoR/wiki/Preprocessing)
 * <b>Tab file</b>
     * Run reactIDR!
     * PARS format shown as below
     * separated by tab and `;`
-    * ![How to](https://github.com/carushi/ParasoR/wiki/reactIDR)
+    * [Move to tutorial](https://github.com/carushi/ParasoR/wiki/reactIDR)
 
 ```
 key       <tab> score1          <tab> score2        <tab> (score3)
