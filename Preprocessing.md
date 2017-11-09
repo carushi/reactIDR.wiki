@@ -35,21 +35,21 @@ python src/score_converter.py --merge --output control_ctss sample1.ctss.bed.tab
 
 ## Score computation
 
-### icshape 
+### 1. icshape 
 ```
 python src/score_converter.py --score icshape --integrated --print_all --ouput sample \
 --coverage case_cov.bed.tab cont_cov.bed.tab --skip_header case_ctss.bed.tab control_ctss.bed.tab
 # compute icshape score
 ```
 
-### Ratio score
+### 2. Ratio score
 ```
 python src/score_converter.py --score ratio --integrated --print_all --ouput sample \
  --coverage case_cov.bed.tab cont_cov.bed.tab --skip_header case_ctss.bed.tab control_ctss.bed.tab
 # compute the coverage ratio score
 ```
 
-### PARS
+### 3. PARS
 
 ```
 python src/score_converter.py --score pars --integrated --print_all --ouput sample \
