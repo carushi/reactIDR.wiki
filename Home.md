@@ -28,7 +28,7 @@ cd ../example && bash training.sh    # Run test
 * <b>Tab file</b>
     * Run reactIDR!
     * PARS format shown as below
-    * separated by tab and `;`
+    * separated by `<tab>` and `;`
     * [Move to tutorial](https://github.com/carushi/ParasoR/wiki/reactIDR)
 
 ```
