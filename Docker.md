@@ -51,7 +51,7 @@ bash count_and_cov.sh /docker/directory/test.bam (test2.bam test3.bam...)
 * -l <lcut>(the minimum length to be remained)
   * Default: 300
   * Reads whose length is less than lcut are filtered.
-  * Remove sequencing reads of the maximum length because reads without any truncation cannot detect the probing sites.
+  * <b>Remove sequencing reads of the maximum length</b> because reads without any truncation cannot detect the probing sites.
 
 ## <a name="head5"></a>5. Copy the results to your local shell
 
