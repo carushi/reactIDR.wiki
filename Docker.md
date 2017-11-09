@@ -8,7 +8,8 @@
 1. [Run scripts](#head4)
 1. [Copy the results to your local shell](#head5)
 
-
+If samtools and bedtools are available locally,
+please use script files available at [https://github.com/carushi/RT_end_counter](https://github.com/carushi/RT_end_counter).
 
 ## Requirement
 
