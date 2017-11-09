@@ -28,16 +28,17 @@ docker run -it carushi/rt_end_counter /bin/bash
 ```
 At that time, check your container_id ((e.g., aabbcc112233).
 
-## <a name="head3"></a>3. Copy bam files from your local shell (or mount your local directory)
+## <a name="head3"></a>3. Copy bam files from your local shell 
 
 ```
 docker cp host/directory/test.bam container_id:/docker/directory/
 ```
+Or mount your local directory.
 
 ## <a name="head4"></a>4. Run scripts
 
 ```
-bash count_and_cov.sh /docker/directory/test.bam
+bash count_and_cov.sh /docker/directory/test.bam test2.bam test3.bam...
 ```
 
 ### Options:
