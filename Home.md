@@ -1,21 +1,37 @@
-Welcome to the reactIDR wiki!
+<br>
 
+<img src="https://raw.githubusercontent.com/carushi/reactIDR/master/image/logo.png" width="250" height="40">
+
+## Welcome to reactIDR wiki!
+
+### How to start
 ```
-Test script
+git clone https://github.com/carushi/ParasoR
+cd ParasoR/src
+git checkout tags/v1.0.0
+python setup.py  build_ext --inplace # cython build
+cd ../example && bash training.sh    # Run test
 ```
 
+### Requirement
+* python3
+* numpy
+* scikit-learn
 
-* Preprocessing
-	* You already have ctss.bed and cov.bed from a bam file using docker image.
+### What is your input
+* Bam file
+    * Use ![docker image](https://hub.docker.com/r/carushi/rt_end_counter/) to convert to the bed file
+    * ![How to](https://github.com/carushi/ParasoR/wiki/_Docker)
+* Bed file
+    * Use scripts to convert to the tab file
+    * ![How to](https://github.com/carushi/ParasoR/wiki/_Preprocessing)
+* Tab file
+    * Run reactIDR!
+    * PARS format shown as below
+    * separated by tab and `;`
 ```
-python script/bed_to_pars_format.py --offset -1 --fasta fast.fa ctss.bed
-# convert read count bed to tab and count the number of each base at modified sites
-python script/bed_to_pars_format.py --offset 0 --fasta fast.fa cov.bed
-# convert coverage bed to computation
-python src/score_converter.py --merge --output control_ctss sample1.ctss.bed.tab sample2.ctss.bed.tab
-# merge replicate data
-python src/score_converter.py --score icshape --skip_header --integrated --ouput sample case_ctss.bed.tab control_ctss.bed.tab
-# compute icshape score
+key       <tab> score1          <tab> score2        <tab> (score3)
+gene name <tab> 1;2;3;0;4;1;... <tab> 2;5;10;11;... <tab> ()
 ```
 
 * IDR computation
