@@ -1,5 +1,5 @@
 # Convert bam files to bed files
-<br>
+
 
 ## Workflow
 1. [Install Docker](#head1)
@@ -8,7 +8,7 @@
 1. [Run scripts](#head4)
 1. [Copy the results to your local shell](#head5)
 
-<br>
+
 
 ## Requirement
 
