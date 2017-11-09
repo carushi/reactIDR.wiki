@@ -3,7 +3,7 @@
 ## When reads are aligned to reference transcripts
 
 ### With fasta files
-* Base count distribution at RT drop off sites is also available)
+* Base count distribution at RT drop off sites is also available.
 
 ```
 python script/bed_to_pars_format.py --offset -1 --fasta fast.fa ctss.bed
@@ -37,20 +37,23 @@ python src/score_converter.py --merge --output control_ctss sample1.ctss.bed.tab
 
 ### icshape 
 ```
-python src/score_converter.py --score icshape --integrated --print_all --ouput sample --coverage case_cov.bed.tab cont_cov.bed.tab --skip_header case_ctss.bed.tab control_ctss.bed.tab
+python src/score_converter.py --score icshape --integrated --print_all --ouput sample \
+--coverage case_cov.bed.tab cont_cov.bed.tab --skip_header case_ctss.bed.tab control_ctss.bed.tab
 # compute icshape score
 ```
 
 ### Ratio score
 ```
-python src/score_converter.py --score ratio --integrated --print_all --ouput sample --coverage case_cov.bed.tab cont_cov.bed.tab --skip_header case_ctss.bed.tab control_ctss.bed.tab
+python src/score_converter.py --score ratio --integrated --print_all --ouput sample \
+ --coverage case_cov.bed.tab cont_cov.bed.tab --skip_header case_ctss.bed.tab control_ctss.bed.tab
 # compute the coverage ratio score
 ```
 
 ### PARS
 
 ```
-python src/score_converter.py --score pars --integrated --print_all --ouput sample --skip_header case_ctss.bed.tab control_ctss.bed.tab
+python src/score_converter.py --score pars --integrated --print_all --ouput sample \
+--skip_header case_ctss.bed.tab control_ctss.bed.tab
 # compute PARS score
 ```
 
