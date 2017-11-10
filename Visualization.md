@@ -1,4 +1,4 @@
-## Simple plots for two csv files of reactIDR
+## Simple plots for one or two csv files of reactIDR
 
 * --window <w>: sliding window of averaging
 
