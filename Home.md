@@ -7,8 +7,7 @@
 ### How to start
 ```
 git clone https://github.com/carushi/reactIDR
-cd ParasoR/src
-git checkout tags/v1.0.1
+cd reactIDR/src
 python setup.py  build_ext --inplace # cython build
 cd ../example && bash training.sh    # Run test
 ```
