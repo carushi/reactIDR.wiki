@@ -17,6 +17,13 @@ cd ../example && bash training.sh    # Run test
 * numpy
 * scikit-learn
 
+* seaborn
+* pandas
+(for visualization)
+
+* pymc
+(for pvalue-based score modeling)
+
 ### What is your input
 * <b>Bam file</b>
     * Use ![docker image](https://hub.docker.com/r/carushi/rt_end_counter/) to convert to the bed file
