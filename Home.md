@@ -16,10 +16,10 @@ cd ../example && bash training.sh    # Run test
 * python3
 * numpy
 * scikit-learn
-
-* seaborn (opt for visualization)
-* pandas (opt for visualization)
-* pymc (opt for pvalue-based score modeling)
+* optional
+  * seaborn (for visualization)
+  * pandas (for visualization)
+  * pymc (for pvalue-based score modeling)
 
 ### What is your input
 * <b>Bam file</b>
