@@ -7,8 +7,8 @@
 ### How to start
 ```
 git clone https://github.com/carushi/reactIDR
-cd reactIDR/src
-python setup.py  build_ext --inplace # cython build
+cd reactIDR/
+python setup.py  build_ext -b reactIDR/
 cd ../example && bash training.sh    # Run test
 ```
 
