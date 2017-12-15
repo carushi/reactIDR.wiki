@@ -16,7 +16,7 @@
 * Docker
 
 ```diff
-+ If you don't want to use the docker image and samtools and bedtools are available locally,
++ If you don't want to use the docker image and both samtools and bedtools are available locally,
 + you can use script files available at [here](https://github.com/carushi/RT_end_counter).
 ```
 <br>
