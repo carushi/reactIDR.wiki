@@ -4,9 +4,9 @@
 ## Workflow
 1. [Install Docker](#head1)
 1. [Pull and run docker image](#head2)
-1. [Copy bam files from your local shell (or mount your local directory)](#head3)
+1. [Copy bam files from your local directory (or mount your local directory)](#head3)
 1. [Run scripts](#head4)
-1. [Copy the results to your local shell](#head5)
+1. [Copy the results to your directory](#head5)
 
 
 
@@ -33,7 +33,7 @@ docker run -it carushi/rt_end_counter /bin/bash
 ```
 At that time, check your container_id ((e.g., aabbcc112233).
 
-## <a name="head3"></a>3. Copy bam files from your local shell 
+## <a name="head3"></a>3. Copy bam files from your local directory
 
 ```
 docker cp host/directory/test.bam container_id:/docker/directory/
@@ -58,7 +58,7 @@ bash count_and_cov.sh /docker/directory/test.bam (test2.bam test3.bam...)
 * -k
   * Keep temporary files for any purpose.
 
-## <a name="head5"></a>5. Copy the results to your local shell
+## <a name="head5"></a>5. Copy the results to your local directory
 
 ```
 docker cp container_id:/docker/directory/filename.bed host/directory/
