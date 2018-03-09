@@ -25,6 +25,7 @@ cd ../example && bash training.sh    # Run test
 * <b>Bam file</b>
     * Use [docker image](https://hub.docker.com/r/carushi/rt_end_counter/) to convert it to the bed file
     * [Move to tutorial](https://github.com/carushi/reactIDR/wiki/Docker)
+    * A shell script is also distributed [here](https://github.com/carushi/RT_end_counter)
 * <b>Bed file</b>
     * Use our scripts to convert it to the tab file
     * [Move to tutorial](https://github.com/carushi/reactIDR/wiki/Preprocessing)
