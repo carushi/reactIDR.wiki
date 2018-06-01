@@ -2,9 +2,7 @@
 
 ## When reads are aligned to reference transcripts
 
-Please prepare for bed files with fasta or bam files.
-
-### With fasta files
+### Bed + Fasta
 * Base count distribution at RT drop off sites is also available.
 
 ```
@@ -14,14 +12,14 @@ python script/bed_to_pars_format.py --offset 0 --fasta fast.fa cov.bed
 # convert coverage bed to computation
 ```
 
-### With bam files
+### Bed + original Bam 
 ```
 python script/bed_to_pars_format.py --offset -1 --bam temp.bam ctss.bed
 python script/bed_to_pars_format.py --offset 0 --bam temp.bam cov.bed
 ```
 
 ## When reads are aligned to a reference genome
-### With gtf/gff files (aligned to genome)
+### Bed + Gtf/Gff (aligned to genome)
 ```
 python script/bed_to_pars_format.py --offset -1 --gtf temp.gtf ctss.bed
 # Count reads at 1nt downstream, written into ctss.bed.tab
