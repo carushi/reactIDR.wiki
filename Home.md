@@ -31,7 +31,6 @@ cd ../example && bash training.sh    # Run test
     * [Move to tutorial](https://github.com/carushi/reactIDR/wiki/Preprocessing)
 * <b>Tab file (as shown below) </b>
     * Run reactIDR!
-    * PARS format shown as below
     * separated by `<tab>` and `;`
     * [Move to tutorial](https://github.com/carushi/reactIDR/wiki/reactIDR)
 
