@@ -29,6 +29,7 @@ cd ../example && bash training.sh    # Run test
 * <b>Bed file</b>
     * Use our scripts to convert it to the tab file
     * [Move to tutorial](https://github.com/carushi/reactIDR/wiki/Preprocessing)
+
 * <b>Tab file (as shown below) </b>
     * Run reactIDR!
     * separated by `<tab>` and `;`
