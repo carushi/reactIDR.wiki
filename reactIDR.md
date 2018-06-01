@@ -16,10 +16,18 @@ Options can be set from a recipe as well.
 
 ## Test
 ```
-python src/IDR_hmm.py --test   --time 10 --core 6        --param sample_parameters.txt --ref ref.fa --output sample.csv \
+python src/IDR_hmm.py --test   --time 10 --core 6        --param sample_parameters.txt --output fit_sample_parameters.txt --ref ref.fa --output sample.csv \
 --case sample_case.ctss_bed.tab --cont sample_case.ctss_bed.tab
 ```
 Posterior probability is written to `test_sample.csv`.
+
+## Fit
+```
+python src/IDR_hmm.py --fit   --time 10 --core 6        --param sample_parameters.txt --ref ref.fa --output sample.csv \
+--case sample_case.ctss_bed.tab --cont sample_case.ctss_bed.tab
+```
+Posterior probability is written to `fit_sample.csv`.
+Set initial parameters from `sample_parameters.txt` and then fit again.
 
 ## IDR computation
 ```
