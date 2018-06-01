@@ -27,7 +27,7 @@ python src/IDR_hmm.py --fit   --time 10 --core 6        --param sample_parameter
 --case sample_case.ctss_bed.tab --cont sample_case.ctss_bed.tab
 ```
 Posterior probability is written to `fit_sample.csv`.
-Set initial parameters from `sample_parameters.txt` and then fit again.
+Read initial parameters from `sample_parameters.txt` and then fit them again.
 
 ## IDR computation
 ```
