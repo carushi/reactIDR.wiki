@@ -2,6 +2,8 @@
 
 ## When reads are aligned to reference transcripts
 
+Please prepare for bed files with fasta or bam files.
+
 ### With fasta files
 * Base count distribution at RT drop off sites is also available.
 
@@ -22,15 +24,17 @@ python script/bed_to_pars_format.py --offset 0 --bam temp.bam cov.bed
 ### With gtf/gff files (aligned to genome)
 ```
 python script/bed_to_pars_format.py --offset -1 --gtf temp.gtf ctss.bed
+# Count reads at 1nt downstream, written into ctss.bed.tab
 python script/bed_to_pars_format.py --offset 0 --gtf temp.gtf cov.bed
-# use "exon" features and several command lines
+# Count reads at an exact positon, written into cov.bed.tab 
 ```
+* "exon" features are applied for counting.
 
 ## Merge replicates
 
 ```
 python src/score_converter.py --merge --output control_ctss sample1.ctss.bed.tab sample2.ctss.bed.tab
-# merge replicate data
+# merge replicate data (sample1.ctss.bed.tab and sample2.ctss.bed.tab)
 ```
 
 ## Score computation
