@@ -24,11 +24,11 @@ cd ../example && bash training.sh    # Run test
 ### What is your input
 * <b>Bam file</b>
     * Use [docker image](https://hub.docker.com/r/carushi/rt_end_counter/) to convert it to the bed file
-    * [Move to tutorial](https://github.com/carushi/reactIDR/wiki/Docker)
+    * [Move to tutorial](https://github.com/carushi/reactIDR/wiki/1.Docker)
     * Our shell script is also available [here](https://github.com/carushi/RT_end_counter)
 * <b>Bed file</b>
     * Use our scripts to convert it to the tab file
-    * [Move to tutorial](https://github.com/carushi/reactIDR/wiki/1.Preprocessing)
+    * [Move to tutorial](https://github.com/carushi/reactIDR/wiki/2.-Bed-to-reactIDR-input)
 
 * <b>Tab file (as shown below) </b>
     * Run reactIDR!
