@@ -28,12 +28,12 @@ cd ../example && bash training.sh    # Run test
     * Our shell script is also available [here](https://github.com/carushi/RT_end_counter)
 * <b>Bed file</b>
     * Use our scripts to convert it to the tab file
-    * [Move to tutorial](https://github.com/carushi/reactIDR/wiki/Preprocessing)
+    * [Move to tutorial](https://github.com/carushi/reactIDR/wiki/1.Preprocessing)
 
 * <b>Tab file (as shown below) </b>
     * Run reactIDR!
     * separated by `<tab>` and `;`
-    * [Move to tutorial](https://github.com/carushi/reactIDR/wiki/reactIDR)
+    * [Move to tutorial](https://github.com/carushi/reactIDR/wiki/3.reactIDR)
 
 ```
 key       <tab> score1          <tab> score2        <tab> (score3)
